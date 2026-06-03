@@ -1,0 +1,8 @@
+{"id": "factorial", "file": "toykit/math_ops.py", "test": "tests/test_math_ops.py", "description": "factorial(n) returns 0 for every input. factorial(0) should be 1 and factorial(5) should be 120."}
+{"id": "palindrome", "file": "toykit/strings.py", "test": "tests/test_strings.py", "description": "is_palindrome is case-sensitive: is_palindrome('Racecar') returns False but should return True. It must ignore case."}
+{"id": "chunk", "file": "toykit/lists.py", "test": "tests/test_lists.py", "description": "chunk(items, size) drops the final partial chunk. chunk([1,2,3,4,5], 2) returns [[1,2],[3,4]] but should include [5]."}
+{"id": "fizzbuzz", "file": "toykit/fizzbuzz.py", "test": "tests/test_fizzbuzz.py", "description": "fizzbuzz(15) returns 'Fizz' instead of 'FizzBuzz'. Multiples of 15 must return 'FizzBuzz'."}
+{"id": "temperature", "file": "toykit/temperature.py", "test": "tests/test_temperature.py", "description": "celsius_to_fahrenheit is off: celsius_to_fahrenheit(0) returns 31 but should be 32, and 100C should be 212F."}
+{"id": "dedupe", "file": "toykit/dedupe.py", "test": "tests/test_dedupe.py", "description": "dedupe loses the original order. dedupe([3,1,3,2,1]) should return [3,1,2] (first-seen order preserved)."}
+{"id": "clamp", "file": "toykit/clamp.py", "test": "tests/test_clamp.py", "description": "clamp(x, lo, hi) is wrong for in-range values: clamp(5, 0, 10) returns 10 but should return 5. Values above hi should clamp to hi."}
+{"id": "wordcount", "file": "toykit/wordcount.py", "test": "tests/test_wordcount.py", "description": "word_count miscounts when words are separated by multiple spaces: word_count('a b  c') returns 4 but should return 3."}
